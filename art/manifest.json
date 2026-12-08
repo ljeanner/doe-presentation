@@ -1,0 +1,284 @@
+{
+  "generatedBy": "scripts/sync-assets.mjs",
+  "assets": [
+    {
+      "path": "attica/attica-optical-clear.webp",
+      "source": "cinematic-preview/public/art/phase3/attica-optical-clear.webp",
+      "group": "attica",
+      "use": "Scene 04 / 06 - Attica optical image, clear (illustrative; see provenance.json for credits)",
+      "bytes": 125562,
+      "sha256": "17dd6c925104bac5762a81bf18ca8b1cf45c3766227e947b7e8ac67528174f7f"
+    },
+    {
+      "path": "attica/attica-optical-clouded.webp",
+      "source": "cinematic-preview/public/art/phase3/attica-optical-clouded.webp",
+      "group": "attica",
+      "use": "Scene 06 - Attica optical image, clouded (illustrative)",
+      "bytes": 122570,
+      "sha256": "83778e7ca8d417134bb38f4011c0602b1a12610a12dfca67cc6607cc44a1ea95"
+    },
+    {
+      "path": "demo/meridian-control-plane-demo.gif",
+      "source": "frontier-notebook/art/meridian-control-plane-demo.gif",
+      "group": "demo",
+      "use": "Scene 15 - control plane animation (4.8 MB)",
+      "bytes": 4900602,
+      "sha256": "c27293c81143eeafe548eb1331e0841e49df67e4a2bfab10f1aa0550f55b2a04"
+    },
+    {
+      "path": "demo/playground-fast-poster.webp",
+      "source": "frontier-notebook/art/playground-fast-poster.webp",
+      "group": "demo",
+      "use": "Poster for the playground recording",
+      "bytes": 29134,
+      "sha256": "a7b897101bfcca9c18a0d911d85857e40d766c9407f9155e3458b1755ac28139"
+    },
+    {
+      "path": "demo/playground-fast.mp4",
+      "source": "frontier-notebook/art/playground-fast.mp4",
+      "group": "demo",
+      "use": "Scene 16 / 17 - Foundry playground recording (3 MB)",
+      "bytes": 3037958,
+      "sha256": "e93e768a83f994c3202f2a485b492bb34f2045c2fcd8398e192dd7520369ef6f"
+    },
+    {
+      "path": "doe/deer-alert.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-alert.webp",
+      "group": "doe",
+      "use": "Doe atlas - alert",
+      "bytes": 61846,
+      "sha256": "5fb10bbbfdf8883c74757261bc64e81adfcc10bab07a434347fd996cb2b820a7"
+    },
+    {
+      "path": "doe/deer-grazing.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-grazing.webp",
+      "group": "doe",
+      "use": "Doe atlas - grazing",
+      "bytes": 65410,
+      "sha256": "60eb47bc0d173e285b4a66e911fa0c4ea7f089b5132d5c460c9c68144dc69b43"
+    },
+    {
+      "path": "doe/deer-looking-up.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-looking-up.webp",
+      "group": "doe",
+      "use": "Doe atlas - looking up",
+      "bytes": 61400,
+      "sha256": "fda65853182dbb258e2f6e40eac75cde12ceb94a131b614d8c963c8e590f5389"
+    },
+    {
+      "path": "doe/deer-standing.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-standing.webp",
+      "group": "doe",
+      "use": "Doe atlas - standing pose",
+      "bytes": 59890,
+      "sha256": "89c71df3109df4258bf36a326f4e0541f7224bd0d848b019af8518cd5bde9865"
+    },
+    {
+      "path": "doe/deer-walk-0.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-walk-0.webp",
+      "group": "doe",
+      "use": "Doe atlas - walk cycle frame 0 (progress indicator, chapter transitions)",
+      "bytes": 58978,
+      "sha256": "ac9a5b274f04bb6521915e675da4b4c850751ecc43800acf811bc7ca68aaa039"
+    },
+    {
+      "path": "doe/deer-walk-1.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-walk-1.webp",
+      "group": "doe",
+      "use": "Doe atlas - walk cycle frame 1",
+      "bytes": 57950,
+      "sha256": "6f7b796700d202b851eec2d8128ed9a12c9a24c0052b14c6e0e670a159a1bf13"
+    },
+    {
+      "path": "doe/deer-walk-2.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-walk-2.webp",
+      "group": "doe",
+      "use": "Doe atlas - walk cycle frame 2",
+      "bytes": 60484,
+      "sha256": "6da3837a83eddf7c0bdd47bf1ce98cf015c764690ce15a688dcfb3889557ac60"
+    },
+    {
+      "path": "doe/deer-walk-3.webp",
+      "source": "cinematic-preview/public/art/phase2/deer-walk-3.webp",
+      "group": "doe",
+      "use": "Doe atlas - walk cycle frame 3",
+      "bytes": 60666,
+      "sha256": "5a89713676445f37226a5b4913334e99c4619394c783a4b7aec76a506c47517a"
+    },
+    {
+      "path": "doe/doe-raise-0.webp",
+      "source": "cinematic-preview/public/art/phase3/doe-raise-0.webp",
+      "group": "doe",
+      "use": "Doe emotion atlas - head rising, frame 0 (shares the hoof registration of the walk atlas)",
+      "bytes": 60098,
+      "sha256": "67dc4d64758fd7406a62c3072cc7da1ceae521683f5259c6108d41358a7fbb91"
+    },
+    {
+      "path": "doe/doe-raise-1.webp",
+      "source": "cinematic-preview/public/art/phase3/doe-raise-1.webp",
+      "group": "doe",
+      "use": "Doe emotion atlas - head rising, frame 1",
+      "bytes": 57418,
+      "sha256": "3aed42f54fa099403aa2915e5bdd7a174fe7756527ecc1ec7c6009db145fa9ad"
+    },
+    {
+      "path": "doe/doe-raise-2.webp",
+      "source": "cinematic-preview/public/art/phase3/doe-raise-2.webp",
+      "group": "doe",
+      "use": "Doe emotion atlas - head rising, frame 2",
+      "bytes": 56694,
+      "sha256": "1cbe34d6f23e82e19dcafdf7ad6e61b6befff0e1add153aa066c804656b9c0db"
+    },
+    {
+      "path": "doe/doe-raise-3.webp",
+      "source": "cinematic-preview/public/art/phase3/doe-raise-3.webp",
+      "group": "doe",
+      "use": "Doe emotion atlas - head rising, frame 3 (looks up at the sky)",
+      "bytes": 57662,
+      "sha256": "24d31e052531096266faf7f853836d76d73dd757c65d6856d40628d7f710ef1c"
+    },
+    {
+      "path": "earth/earth-day.jpg",
+      "source": "cinematic-preview/public/art/earth-day.jpg",
+      "group": "earth",
+      "use": "Texture of the graphite 3D Earth (world layer)",
+      "bytes": 1461877,
+      "sha256": "228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01"
+    },
+    {
+      "path": "earth/earth-sketch-complete.png",
+      "source": "frontier-notebook/art/earth-sketch-complete.png",
+      "group": "earth",
+      "use": "Alternative static Earth drawing",
+      "bytes": 2757188,
+      "sha256": "b6e9226f063ec79286962e82a1a4a4017440e633cc8dd7ffdd38460a3d6cc54e",
+      "credit": "Conceptual AI-assisted illustration for Lucile Jeanneret's illustrated white paper.",
+      "limit": "Illustrative reconstruction, not pixel-identical outpainting, scientific imagery, verified orbital geometry or evidence of an actual mission. Original earth-sketch.png is retained unchanged."
+    },
+    {
+      "path": "earth/earth-sketch.png",
+      "source": "meridian-corporate/public/art/earth-sketch.png",
+      "group": "earth",
+      "use": "Static fallback when WebGL is unavailable",
+      "bytes": 832369,
+      "sha256": "16b546fe4fe5139edd346333689c2f7cb46d1dba1491f23ed080bda5df6ff03e"
+    },
+    {
+      "path": "film/doe-opening-short-poster.jpg",
+      "source": "frontier-notebook/art/doe-opening-short-poster.jpg",
+      "group": "film",
+      "use": "Scene 03 - static fallback and poster for the doe film",
+      "bytes": 14685,
+      "sha256": "c1e803e0bf3e0fd0e28e9ed216b35d972ff144d07c37a62e36c44dd811ec01bc"
+    },
+    {
+      "path": "film/doe-opening-short.mp4",
+      "source": "frontier-notebook/art/doe-opening-short.mp4",
+      "group": "film",
+      "use": "Scene 03 - the original doe short film (30.1 s, 640x360, no audio)",
+      "bytes": 6255231,
+      "sha256": "a98a7b8db8cae48c724c9ea22f527d2d67315ad5b24b66813f35dcbf16373637",
+      "credit": "The Doe Project opening animation, supplied by the author.",
+      "limit": "Fictional story, not a reconstruction of the 2024 Varnavas fire."
+    },
+    {
+      "path": "forest/burned-clearing.webp",
+      "source": "cinematic-preview/public/art/phase3/burned-clearing.webp",
+      "group": "forest",
+      "use": "Ascent out of the film (chapter I) - same burned clearing as the last frame of the short film",
+      "note": "Image edit of the approved clearing with bare charred trees; original mountain terrain composited back in place. Foreground branch details are illustrative.",
+      "bytes": 682010,
+      "sha256": "2c8a40b004c35fb970f73ffa7df502d40e91ba58fc4c55198cdde0ff0c2077af"
+    },
+    {
+      "path": "forest/forest.webp",
+      "source": "cinematic-preview/public/art/forest.webp",
+      "group": "forest",
+      "use": "Forest landscape for the opening, film scene and closing",
+      "bytes": 758918,
+      "sha256": "cf2ff56f4455de0a7768b26beca6b19d230ad85bf6a608f8e1879aaf782d8efb"
+    },
+    {
+      "path": "meridian/customers.webp",
+      "source": "cinematic-preview/public/art/meridian-film/customers.webp",
+      "group": "meridian",
+      "use": "Scene 08 - customers drawing",
+      "bytes": 633648,
+      "sha256": "1e91abd59e1a4dc2ea41cda2c04c5cc429a4078eb83a578aac1301c615b48331"
+    },
+    {
+      "path": "meridian/meridian-logo.webp",
+      "source": "frontier-notebook/art/meridian-logo-reading.webp",
+      "group": "meridian",
+      "use": "Scene 07 - Meridian logo",
+      "bytes": 62910,
+      "sha256": "3fed9d948bc0fadba310038306b0ccdfab7704d89654f4e722293e6178263683"
+    },
+    {
+      "path": "meridian/meridian-offices-rome.webp",
+      "source": "frontier-notebook/art/meridian-offices-rome-reading.webp",
+      "group": "meridian",
+      "use": "Scene 07 - Rome offices",
+      "bytes": 279236,
+      "sha256": "0fb7c38b0632c08a287fe046229f4965130df834bae225684884b24f26a71083"
+    },
+    {
+      "path": "meridian/meridian-world-map.webp",
+      "source": "frontier-notebook/art/meridian-world-map-reading.webp",
+      "group": "meridian",
+      "use": "Scene 07 / 09 - Rome HQ and ground stations map",
+      "bytes": 174492,
+      "sha256": "a6875496349ad3d12dc89380d172996c9b93742656caddcce550fafff713c8d6"
+    },
+    {
+      "path": "meridian/people.webp",
+      "source": "cinematic-preview/public/art/meridian-film/people.webp",
+      "group": "meridian",
+      "use": "Scene 08 - stakeholders drawing",
+      "bytes": 606670,
+      "sha256": "410a74f507211df9ad533869610c9217fd3cf9d96fbf80169336c2dcb43dcb62"
+    },
+    {
+      "path": "meridian/rome.webp",
+      "source": "cinematic-preview/public/art/meridian-film/rome.webp",
+      "group": "meridian",
+      "use": "Scene 07 - Rome drawing",
+      "bytes": 639740,
+      "sha256": "810799ee0111a673643da73d2644342d322ffe4ae643659db6d093f482866405"
+    },
+    {
+      "path": "ops/mission-control.webp",
+      "source": "cinematic-preview/public/art/phase3/mission-control.webp",
+      "group": "ops",
+      "use": "Scene 09 / 10 - operators working a request by phone and screens",
+      "note": "Original AI-generated graphite illustration; room view is illustrative, not documentary.",
+      "bytes": 733782,
+      "sha256": "74ccb21dea8a6d99cb498f141eae7ae34db45a76f927f2787806f54fc453590e"
+    },
+    {
+      "path": "space/satellite.png",
+      "source": "cinematic-preview/public/art/satellite.png",
+      "group": "space",
+      "use": "Satellite drawing used in the orbit scenes",
+      "bytes": 26726,
+      "sha256": "93eaf530ea12c17a0c462da18cc9387fd2ced62ea1303b12847ae051376fee77"
+    },
+    {
+      "path": "station/svalbard-station.webp",
+      "source": "cinematic-preview/public/art/phase3/svalbard-station.webp",
+      "group": "station",
+      "use": "Chapter II interlude - the downlink signal arrives at a ground station",
+      "note": "Original AI-generated graphite illustration; station view is illustrative, not documentary.",
+      "bytes": 621054,
+      "sha256": "d44c5d7fbefaf4168c16df02715c57b3cb1dc486865cf35c8a48968a5c979a44"
+    }
+  ],
+  "missing": [],
+  "skipped": [
+    {
+      "path": "film/the-world-cant-wait-final.mp4",
+      "source": "cinematic-preview/exports/the-world-cant-wait-final.mp4",
+      "reason": "optional extended film (use --with-extended-film)"
+    }
+  ]
+}

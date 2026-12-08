@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive explainer of how an Italian Earth-observation satellite operator works today."
+    />
+    <title>EO Operator Explorer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%2338bdf8'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/main-C_s3ziMK.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/store-Be5_0q7J.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-BLHGkKcr.css">
+  </head>
+  <body class="view-business">
+    <a class="skip" href="#stage">Skip to the globe</a>
+    <header id="topbar"></header>
+    <main id="main">
+      <aside id="glossary" aria-labelledby="gloss-title"></aside>
+      <div id="today" role="region" aria-label="How it works today" hidden></div>
+      <div id="stage">
+        <div
+          id="globe"
+          role="img"
+          aria-label="Interactive 3D globe of the constellation, ground stations and requests"
+        ></div>
+        <div id="fallback" hidden></div>
+        <div id="company" class="card-float"></div>
+        <div id="regulation"></div>
+        <aside id="detail" hidden></aside>
+        <div id="legend"></div>
+        <div id="tooltip" hidden></div>
+        <div id="controls"></div>
+        <div id="sims"></div>
+        <aside id="obs" aria-label="Wildfire observation images" hidden></aside>
+        <div id="nav" role="group" aria-label="Globe navigation"></div>
+        <button id="m-cta" class="m-cta" type="button">▶ Guided wildfire mission</button>
+        <div id="mission" hidden></div>
+        <details id="objects" class="sr-details"></details>
+      </div>
+    </main>
+    <footer id="footer"></footer>
+    <div id="dialogs"></div>
+  </body>
+</html>
